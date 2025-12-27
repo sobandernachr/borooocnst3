@@ -1,0 +1,209 @@
+{
+  "common": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "projects": "Projets",
+    "clients": "Clients",
+    "careers": "Carrières",
+    "news": "Actualités",
+    "contact": "Contact",
+    "readMore": "Lire plus",
+    "viewAll": "Voir tout",
+    "getQuote": "Demander un devis",
+    "learnMore": "En savoir plus",
+    "submit": "Envoyer",
+    "loading": "Chargement...",
+    "search": "Rechercher"
+  },
+  "nav": {
+    "toggleMenu": "Menu",
+    "languageSwitcher": "Langue"
+  },
+  "home": {
+    "hero": {
+      "title": "BORA Construction",
+      "subtitle": "Construire l'avenir avec confiance",
+      "description": "Votre partenaire de confiance pour la construction et le développement immobilier au Maroc",
+      "cta1": "Nos Projets",
+      "cta2": "Demander un devis"
+    },
+    "about": {
+      "title": "Qui sommes-nous ?",
+      "description": "Une entreprise marocaine leader dans le domaine de la construction, offrant des solutions complètes pour les projets résidentiels, commerciaux et industriels"
+    },
+    "stats": {
+      "projects": "Projets réalisés",
+      "experience": "Ans d'expérience",
+      "employees": "Employés",
+      "satisfaction": "Satisfaction client"
+    },
+    "services": {
+      "title": "Nos Services Principaux"
+    },
+    "projects": {
+      "title": "Nos Projets Phares"
+    },
+    "whyUs": {
+      "title": "Pourquoi BORA CONSTRUCTION ?",
+      "quality": {
+        "title": "Qualité et Crédibilité",
+        "description": "Nous respectons les normes de qualité les plus élevées"
+      },
+      "team": {
+        "title": "Équipe Professionnelle",
+        "description": "Une équipe d'ingénieurs et de techniciens expérimentés"
+      },
+      "delivery": {
+        "title": "Livraison à temps",
+        "description": "Nous livrons les projets dans les délais convenus"
+      },
+      "pricing": {
+        "title": "Prix Compétitifs",
+        "description": "Le meilleur rapport qualité-prix"
+      }
+    },
+    "partners": {
+      "title": "Partenaires de Succès"
+    },
+    "cta": {
+      "title": "Prêt à démarrer votre projet ?",
+      "subtitle": "Contactez-nous aujourd'hui pour une consultation gratuite",
+      "button": "Nous contacter"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "À propos - L'histoire de BORA CONSTRUCTION"
+    },
+    "story": {
+      "title": "Notre Histoire"
+    },
+    "vision": {
+      "title": "Notre Vision",
+      "content": "Être le premier choix pour la construction au Maroc"
+    },
+    "mission": {
+      "title": "Notre Mission",
+      "content": "Fournir des solutions de construction exceptionnelles"
+    },
+    "values": {
+      "title": "Nos Valeurs",
+      "integrity": "Intégrité",
+      "quality": "Qualité",
+      "innovation": "Innovation",
+      "safety": "Sécurité",
+      "sustainability": "Durabilité",
+      "teamwork": "Travail d'équipe"
+    },
+    "team": {
+      "title": "Notre Équipe de Direction"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Nos Services Complets"
+    },
+    "process": {
+      "title": "Notre Processus",
+      "step1": {
+        "title": "Consultation Initiale",
+        "description": "Nous comprenons vos besoins et exigences"
+      },
+      "step2": {
+        "title": "Planification et Conception",
+        "description": "Nous créons un plan détaillé et des solutions optimales"
+      },
+      "step3": {
+        "title": "Exécution",
+        "description": "Nous commençons avec une équipe professionnelle"
+      },
+      "step4": {
+        "title": "Suivi",
+        "description": "Nous surveillons la qualité à chaque étape"
+      },
+      "step5": {
+        "title": "Livraison et Suivi",
+        "description": "Nous livrons et fournissons le support nécessaire"
+      }
+    }
+  },
+  "projects": {
+    "hero": {
+      "title": "Nos Projets - Réalisations dont nous sommes fiers"
+    },
+    "filters": {
+      "all": "Tous",
+      "residential": "Résidentiel",
+      "commercial": "Commercial",
+      "industrial": "Industriel",
+      "infrastructure": "Infrastructure"
+    },
+    "status": {
+      "completed": "Terminé",
+      "ongoing": "En cours"
+    },
+    "details": {
+      "location": "Emplacement",
+      "area": "Surface",
+      "duration": "Durée",
+      "client": "Client",
+      "year": "Année"
+    }
+  },
+  "careers": {
+    "hero": {
+      "title": "Rejoignez l'équipe BORA"
+    },
+    "why": {
+      "title": "Pourquoi travailler avec nous ?"
+    },
+    "openPositions": {
+      "title": "Postes Ouverts"
+    },
+    "apply": "Postuler"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contactez-nous"
+    },
+    "form": {
+      "title": "Envoyer un message",
+      "name": "Nom complet",
+      "email": "Email",
+      "phone": "Téléphone",
+      "company": "Entreprise (optionnel)",
+      "inquiryType": "Type de demande",
+      "message": "Votre message",
+      "submit": "Envoyer",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé avec succès !",
+      "error": "Une erreur s'est produite. Veuillez réessayer."
+    },
+    "inquiryTypes": {
+      "general": "Demande générale",
+      "quote": "Demande de devis",
+      "partnership": "Partenariat",
+      "job": "Emploi",
+      "support": "Support technique"
+    },
+    "info": {
+      "title": "Coordonnées",
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "email": "Email",
+      "hours": "Heures d'ouverture"
+    }
+  },
+  "footer": {
+    "about": "À propos",
+    "quickLinks": "Liens rapides",
+    "services": "Services",
+    "contactUs": "Contactez-nous",
+    "followUs": "Suivez-nous",
+    "rights": "© 2025 BORA CONSTRUCTION. Tous droits réservés.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "cookies": "Politique des cookies"
+  }
+}
